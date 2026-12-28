@@ -1,0 +1,4 @@
+Imagens das cartas usadas no app Meus estudos
+
+cartas/ e cartas/m/: tarot Rider-Waite, desenhos de Pamela Colman Smith, edição de 1909, domínio público. Origem: Wikimedia Commons. Convertidas e reduzidas.
+cartas/ms/: CBD Tarot de Marseille, de Yoav Ben-Dov (www.cbdtarot.com), licença CC BY 3.0 (https://creativecommons.org/licenses/by/3.0). Convertidas e reduzidas.
